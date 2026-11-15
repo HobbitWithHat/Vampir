@@ -10,4 +10,7 @@ images {
 images {
   image: "/assets/images/floors_walls_no_shadows.png"
 }
+images {
+  image: "/assets/images/menu.png"
+}
 extrude_borders: 2

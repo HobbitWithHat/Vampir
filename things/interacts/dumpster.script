@@ -32,6 +32,8 @@ function on_message(self, message_id, message, sender)
 				self.text = true
 				if self.line < 5 then
 					self.line = self.line+1
+				else
+					self.line = 1
 				end
 			end
 

@@ -20,8 +20,8 @@ instances {
   id: "transition"
   prototype: "/things/transition/transition.go"
   position {
-    x: -80.46432
-    y: 49.301376
+    x: -80.0
+    y: 53.0
     z: 0.1
   }
 }
@@ -38,9 +38,13 @@ instances {
   id: "npc1"
   prototype: "/things/npc/npc.go"
   position {
-    x: -81.35933
-    y: -0.45950386
+    x: -49.35933
+    y: -0.459504
     z: 0.3
+  }
+  rotation {
+    z: -0.7009024
+    w: 0.7132572
   }
   component_properties {
     id: "npc"

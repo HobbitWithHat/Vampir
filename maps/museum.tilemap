@@ -1542,6 +1542,11 @@ layers {
     tile: 1404
   }
   cell {
+    x: 17
+    y: 12
+    tile: 2226
+  }
+  cell {
     x: 1
     y: 13
     tile: 954
@@ -1572,6 +1577,11 @@ layers {
     tile: 955
   }
   cell {
+    x: 17
+    y: 13
+    tile: 2178
+  }
+  cell {
     x: 1
     y: 14
     tile: 906
@@ -1589,7 +1599,7 @@ layers {
   cell {
     x: 5
     y: 14
-    tile: 88
+    tile: 419
   }
   cell {
     x: 8
@@ -1724,6 +1734,31 @@ layers {
     x: 17
     y: 9
     tile: 1899
+  }
+  cell {
+    x: 0
+    y: 12
+    tile: 2514
+  }
+  cell {
+    x: 1
+    y: 12
+    tile: 2515
+  }
+  cell {
+    x: 0
+    y: 13
+    tile: 2466
+  }
+  cell {
+    x: 1
+    y: 13
+    tile: 2467
+  }
+  cell {
+    x: 17
+    y: 13
+    tile: 470
   }
 }
 layers {

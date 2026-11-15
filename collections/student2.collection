@@ -20,8 +20,8 @@ instances {
   id: "transition"
   prototype: "/things/transition/transition.go"
   position {
-    x: -79.46432
-    y: 49.301376
+    x: -80.0
+    y: 53.0
     z: 0.1
   }
 }

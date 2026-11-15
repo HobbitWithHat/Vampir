@@ -24,7 +24,7 @@ M = {
 	[hash("tileset")] = {
 		name = "Tileset",
 		pic = "floors_walls_no_shadows",
-		scale = 0.75,
+		scale = 1.5,
 		text = {"I used so-called tilemaps for building the environment.",
 			"With this technique, a map is made out of tiles of a uniform size.",
 			"What these tiles show depend on the used tile set, a large image file, which gets referenced.",
@@ -52,6 +52,19 @@ M = {
 			"All of them are designed with modern, everyday clothes.",
 			"But since I wanted to give the world a fantasy-ish-setting, the Stranger wears a medieval cloak over his business-suit.",
 			"This blends modernity with fantasy, and also is an easy option to hide his face, so it was easier to reuse him."}
+	},
+
+	[hash("menu")] = {
+		name = "Menu picture",
+		pic = "menu",
+		scale = 0.5,
+		text = {"Since vampires have the abilities to turn into bats, I was able to make the changing of rooms instantly.",
+			"To represent this switch as flying as a bat, I added a sound effect of bat wings, as well as a picture showing a bat in front of a building.",
+			"I drew this, as the characters, in a program designed for pixel art, especially for games.",
+			"I went for a whimsical-gothic-horror style with curved lines, unrealisticly tall and narrow shapes, and heavy use of black and purple.",
+			"The style is mnostly inspired by horror comics of my childhood, as well as Tim Burtons style of movies.",
+			"To further emphasis the flying-bat-idea, the player selects the rooms by clicking on icons in the windows.",
+			"First, I wanted just the windows to be clicked, but this proved to be to unintuitive, so I added a white bat icon to show the existence of a room."}
 	},
 
 	[hash("time")] = {
@@ -92,6 +105,20 @@ M = {
 			"Therefore, it is common practice to use a large variety of premade assets, mainly music and art, either for free or paid.",
 			"I decided on a pixelart style, as it is easy to adopt, and small, generally normal rooms.",
 			"Also, it is advisable to create a minimal amount of gameplay features, and work with variations of those systems."}
+	},
+
+	[hash("scrap")] = {
+		name = "Scrapped Features",
+		pic = nil,
+		scale = 1,
+		text = {"During development, a lot of ideas rise, and sadly, most of them have to be stored for later and eventually be scrapped.",
+			"This usually happens because they don't fit the gameplay or theme, they are to difficult to implement, or there isn't enough time.",
+			"Using every idea is usually bad and can result in something called 'feature creep', leading to a bloated and confusing experience.",
+			"Some of the scrapped features of this game are as follows:",
+			"A blood sucking mechanic, where the vampire would run out of blood. This would have forced the player to attack NPCs and risk being caught.",
+			"A cieling-walk mechanik. The player would have been able to flip the room and walk on the ceiling, ro solve puzzles and find new rooms.",
+			"A juke box in the cafe, where the vampire would dance.",
+			"The dumpster-jokes used to be randomized. This resulted in players being confused about how many lines there were, ultimately missing some."}
 	}
 	
 }

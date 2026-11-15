@@ -47,7 +47,7 @@ function on_message(self, message_id, message, sender)
 		gui.set_visible(self.hinttext, false)
 
 	elseif message_id == hash("notice") then
-		local text = message.name .. " collected"
+		local text = message.name .. " " .. message.word
 		gui.set_text(self.noticetext, text)
 		gui.set_visible(self.notice, true)
 		gui.set_visible(self.noticetext, true)
