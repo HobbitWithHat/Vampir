@@ -487,11 +487,6 @@ layers {
     tile: 1110
   }
   cell {
-    x: 1
-    y: 0
-    tile: 1062
-  }
-  cell {
     x: 5
     y: 0
     tile: 951
@@ -694,6 +689,11 @@ layers {
     x: 7
     y: -1
     tile: 2319
+  }
+  cell {
+    x: 1
+    y: 0
+    tile: 1062
   }
   cell {
     x: -2

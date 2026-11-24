@@ -1,6 +1,5 @@
 function init(self)
 	self.background = gui.get_node("textbox_background")
-	--self.border = gui.get_node("textbox_border")
 	self.text = gui.get_node("textbox_text")
 	self.fog = gui.get_node("fog")
 	self.speaker = gui.get_node("speaker_text")
@@ -13,7 +12,6 @@ function init(self)
 
 
 	gui.set_visible(self.background, false)
-	--gui.set_visible(self.border, false)
 	gui.set_visible(self.text, false)
 	gui.set_visible(self.speaker, false)
 	gui.set_visible(self.notice, false)
@@ -28,13 +26,11 @@ function on_message(self, message_id, message, sender)
 		gui.set_text(self.text, message.text)
 		gui.set_text(self.speaker, message.speaker)
 		gui.set_visible(self.background, true)
-		--gui.set_visible(self.border, true)
 		gui.set_visible(self.text, true)
 		gui.set_visible(self.speaker, true)
 
 	elseif message_id == hash("hide_text") then
 		gui.set_visible(self.background, false)
-		--gui.set_visible(self.border, false)
 		gui.set_visible(self.text, false)
 		gui.set_visible(self.speaker, false)
 
@@ -74,12 +70,10 @@ function on_message(self, message_id, message, sender)
 		gui.set_texture(self.exhibit, "exhibits")
 		gui.play_flipbook(self.exhibit, message.pic)
 		gui.set_scale(self.exhibit, vmath.vector3(message.scale,message.scale,message.scale))
-		--gui.animate(self.dark, gui.PROP_COLOR, vmath.vector4(0,0,0,0.5), gui.EASING_LINEAR, 0.5)
 		gui.animate(self.exhibit, gui.PROP_COLOR, vmath.vector4(1,1,1,1), gui.EASING_LINEAR, 0.5)
 		gui.animate(self.exhibit, gui.PROP_POSITION, vmath.vector3(640,360,0.5), gui.EASING_LINEAR, 0.5)
 
 	elseif message_id == hash("hide_exhibit") then
-		--gui.animate(self.dark, gui.PROP_COLOR, vmath.vector4(0,0,0,0), gui.EASING_LINEAR, 0.5)
 		gui.animate(self.exhibit, gui.PROP_COLOR, vmath.vector4(0,0,0,0), gui.EASING_LINEAR, 0.5)
 		gui.animate(self.exhibit, gui.PROP_POSITION, vmath.vector3(640,300,0.5), gui.EASING_LINEAR, 0.5)
 		

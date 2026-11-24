@@ -7,6 +7,7 @@ M = {
 		scale = 1,
 		text = {"My goal was to make a cozy vampire game, where the vampire is presented a low-stakes problem and tasked to talk to his neighbours.",
 			"I wanted the setting to be modern, but also to incorporate the vampire as a normal thing the neighbours are familiar with.",
+			"I imagined this to create a more fairy tale like vibe, instead of pure fantasy.",
 			"Therefore, i wanted to subtily blend in fantasy-aspects in a modern-day world.",
 			"The janitors are a knightly order, the student is studying magic, and the nameless NPCs wear cloaks above their suits."}
 	},
@@ -39,15 +40,15 @@ M = {
 		scale = 3,
 		text = {"This is the sprite sheet for our main character.", "To make Vampire appear on screen, sections of this sprite sheet are displayed and changed to create an animation.",
 			"I went for a simplistic, pixelated style, as it would fit in with the used environment assets.",
-			"Als, this gives Vampire a big SpongeBob-Energy.", "I like spongebob."}		
+			"Als, this gives Vampire a big Spongebob-Energy.", "I like Spongebob."}		
 	},
 
 	[hash("npcs")] = {
 		name = "NPCs",
 		pic = "npcs",
 		scale = 3,
-		text = {"My goal was to make all characters fitting the same artstyle, so the Spongebob-Stle for all characters continued.",
-			"Since the NPCs aren't supposed to move, I only drew them standing, other than Vampire.",
+		text = {"My goal was to make all characters fitting the same artstyle, so the Spongebob-Style for all characters continued.",
+			"Since the NPCs aren't supposed to move, I only drew them standing, unlike the Vampire.",
 			"I wanted to invoke a friendly, cozy style for the NPCs that are appealing to look at and easy to differenciate.",
 			"All of them are designed with modern, everyday clothes.",
 			"But since I wanted to give the world a fantasy-ish-setting, the Stranger wears a medieval cloak over his business-suit.",

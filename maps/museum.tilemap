@@ -1726,6 +1726,11 @@ layers {
     tile: 1995
   }
   cell {
+    x: 0
+    y: 8
+    tile: 1071
+  }
+  cell {
     x: 17
     y: 8
     tile: 1947
@@ -1905,6 +1910,11 @@ layers {
     tile: 726
   }
   cell {
+    x: 4
+    y: 4
+    tile: 1759
+  }
+  cell {
     x: 18
     y: 4
     tile: 728
@@ -1913,6 +1923,16 @@ layers {
     x: -1
     y: 4
     tile: 726
+  }
+  cell {
+    x: 12
+    y: 5
+    tile: 1846
+  }
+  cell {
+    x: 13
+    y: 5
+    tile: 1847
   }
   cell {
     x: 18
@@ -1945,6 +1965,11 @@ layers {
     tile: 726
   }
   cell {
+    x: 17
+    y: 8
+    tile: 1947
+  }
+  cell {
     x: 18
     y: 8
     tile: 728
@@ -1953,6 +1978,11 @@ layers {
     x: -1
     y: 8
     tile: 726
+  }
+  cell {
+    x: 17
+    y: 9
+    tile: 1899
   }
   cell {
     x: 18
