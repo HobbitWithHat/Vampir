@@ -1,5 +1,5 @@
 [project]
-title = Vampir
+title = Vampires Meetup
 developer = Farland Travelers
 
 [bootstrap]
@@ -21,7 +21,7 @@ shared_state = 1
 app_icon = /assets/app_icons/vampir.ico
 
 [osx]
-app_icon = /assets/app_icons/appicon.icns
+app_icon = /assets/app_icons/vampir.icns
 
 [android]
 input_method = HiddenInputField

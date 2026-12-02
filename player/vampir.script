@@ -117,6 +117,7 @@ function on_message(self, message_id, message, sender)
 	elseif message_id == hash("collect") then
 		self.stuff[message.item] = true
 		msg.post("/hud#hud", "notice", { name = message.item, word = "collected" })
+		msg.post(".", "clear_object")
 
 	elseif message_id == hash("clear_object") then
 		self.object = nil
